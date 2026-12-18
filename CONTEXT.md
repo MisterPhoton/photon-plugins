@@ -48,6 +48,20 @@ Reach is a property of the skill, not of its procedure. A skill that belongs in 
 pipeline another skill drives must be agent-reachable however interactive it is:
 asking the human questions is not the same as needing the human to launch it.
 
+## Ambient guidance
+
+The effect an agent-reachable skill's description has on behavior when the skill
+never fires. Every description sits in context every turn, so the agent reads it as
+a standing principle as well as a trigger, the way a person's values shape
+decisions they never stop to deliberate. This is intended, and it is the main job
+of a principle skill: steering many small choices without the cost of loading the
+body.
+
+Ambient guidance can be tuned but not enforced. Forcing language ("must always
+apply") does not make a skill fire. A description is written for what it nudges
+as much as for when it triggers. It is a property of the description; Reach
+decides whether a description exists at all.
+
 ## Handoff
 
 One Skill cluster member naming another that the *agent* is expected to fire. A
